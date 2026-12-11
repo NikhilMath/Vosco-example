@@ -140,11 +140,13 @@ h1 em { color: var(--brass); font-style: italic; font-weight: 600; }
 .menu-col h3 { font: 800 1.7rem var(--serif); color: var(--ink); margin-bottom: .8em; }
 
 .menu ul { list-style: none; margin: 0; padding: 0; }
-.menu li { display: flex; align-items: baseline; gap: 10px; padding: 11px 0; }
+.menu li { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 10px; padding: 11px 0; }
 .menu li + li { border-top: 1px solid var(--paper-2); }
 .menu li span { font-weight: 500; }
 .menu li i { flex: 1; border-bottom: 2px dotted var(--line); transform: translateY(-4px); }
 .menu li b { font: 600 1.15rem var(--serif); color: var(--red); white-space: nowrap; }
+.menu li small { flex-basis: 100%; color: var(--muted); font-size: .85rem; line-height: 1.4; }
+.menu li p { flex-basis: 100%; margin: 6px 0 2px; color: var(--muted); font-size: .88rem; line-height: 1.5; }
 .menu-cta { margin-top: 48px; display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap; color: var(--muted); }
 .menu-cta a:not(.btn) { color: var(--text); font-weight: 600; }
 
