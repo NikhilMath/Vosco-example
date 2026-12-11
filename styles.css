@@ -150,7 +150,8 @@ h1 em { color: var(--brass); font-style: italic; font-weight: 600; }
 .menu-cta a:not(.btn) { color: var(--text); font-weight: 600; }
 
 /* Team */
-.team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.team { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px; }
+.team .barber { flex: 0 1 calc((100% - 56px) / 3); }
 .barber {
   background: var(--ink-2);
   border: 1px solid var(--line-dark);
@@ -159,7 +160,7 @@ h1 em { color: var(--brass); font-style: italic; font-weight: 600; }
   transition: transform .25s ease, border-color .25s ease;
 }
 .barber:hover { transform: translateY(-4px); border-color: var(--brass); }
-.barber img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; filter: saturate(.9) contrast(1.03); transition: filter .3s ease; background: var(--ink-3); }
+.barber img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 30%; filter: saturate(.9) contrast(1.03); transition: filter .3s ease; background: var(--ink-3); }
 .barber:hover img { filter: none; }
 .barber-body { padding: 24px 26px 28px; }
 .barber h3 { font: 800 1.35rem var(--serif); margin-bottom: .15em; }
@@ -256,7 +257,8 @@ h1 em { color: var(--brass); font-style: italic; font-weight: 600; }
 
 /* Responsive */
 @media (max-width: 1000px) {
-  .menu, .team { grid-template-columns: repeat(2, 1fr); }
+  .menu { grid-template-columns: repeat(2, 1fr); }
+  .team .barber { flex-basis: calc((100% - 28px) / 2); }
   .menu-col:last-child { grid-column: 1 / -1; }
   .visit { grid-template-columns: 1fr; gap: 40px; }
 }
@@ -289,7 +291,8 @@ h1 em { color: var(--brass); font-style: italic; font-weight: 600; }
   .hero-meta { margin-top: 40px; gap: 12px 28px; }
   .section { padding: 80px 0; }
   .section-head { margin-bottom: 44px; }
-  .menu, .team { grid-template-columns: 1fr; }
+  .menu { grid-template-columns: 1fr; }
+  .team .barber { flex-basis: 100%; }
   .menu-col { padding: 30px 24px 22px; }
   .gallery { columns: 2; column-gap: 10px; }
   .gallery button { margin-bottom: 10px; }
