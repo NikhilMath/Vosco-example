@@ -56,21 +56,15 @@ links.addEventListener("click", (e) => { if (e.target.closest("a")) setMenu(fals
 })();
 
 // Gallery
-const BASE = "https://img1.wsimg.com/isteam/ip/9cce2a00-6965-47c5-9766-1b004aaeb468/";
-const photos = [
-  "IMG-7028.jpg", "IMG-6958.jpg", "044E718D-B983-40F4-8007-2C00B70517EB.jpg", "6518CA46-3049-465D-B20E-652BFBF9057F.jpg",
-  "IMG-1032.jpg", "IMG-1458.jpg", "66976352361--98F92B42-4B91-4936-9734-77267BD13.jpg", "IMG-7021.jpg",
-  "IMG-1463.jpg", "IMG-7030.jpg", "IMG-7027.jpg", "IMG-1452.jpg",
-  "IMG-1455.jpg", "IMG-1460.jpg", "IMG-1453.jpg", "IMG-1466.jpg",
-  "IMG-1461.jpg", "IMG-1464.jpg", "IMG-1465.jpg", "IMG-1337.jpg", "IMG-1578.jpg",
-];
+const PHOTO_COUNT = 21;
+const photos = Array.from({ length: PHOTO_COUNT }, (_, i) => String(i + 1).padStart(2, "0") + ".jpg");
 const grid = document.getElementById("gallery-grid");
 photos.forEach((file, i) => {
   const btn = document.createElement("button");
   btn.type = "button";
   btn.setAttribute("aria-label", `Open photo ${i + 1} of ${photos.length}`);
   const img = document.createElement("img");
-  img.src = `${BASE}${file}/:/rs=w:600`;
+  img.src = `images/gallery/thumb/${file}`;
   img.alt = `Haircut by Vosco's Barbershop, photo ${i + 1}`;
   img.loading = "lazy";
   img.addEventListener("error", () => btn.remove());
@@ -85,7 +79,7 @@ const lbImg = lb.querySelector("img");
 let current = 0;
 const show = (i) => {
   current = (i + photos.length) % photos.length;
-  lbImg.src = `${BASE}${photos[current]}/:/rs=w:1400`;
+  lbImg.src = `images/gallery/full/${photos[current]}`;
   lbImg.alt = `Haircut photo ${current + 1} of ${photos.length}`;
 };
 function openLightbox(i) { show(i); lb.showModal(); }

@@ -92,7 +92,7 @@ h1, h2 { font-family: var(--serif); font-weight: 800; letter-spacing: -.01em; }
   background:
     linear-gradient(90deg, rgba(20,17,16,.92) 0%, rgba(20,17,16,.7) 45%, rgba(20,17,16,.25) 100%),
     linear-gradient(0deg, rgba(20,17,16,.9) 0%, rgba(20,17,16,0) 40%),
-    url("https://img1.wsimg.com/isteam/ip/9cce2a00-6965-47c5-9766-1b004aaeb468/IMG-0881.jpg/:/rs=w:1600") center 60% / cover no-repeat;
+    url("images/shop.jpg") center 60% / cover no-repeat;
   transform: scale(1.04);
   animation: settle 2.4s ease-out forwards;
 }
@@ -138,8 +138,8 @@ h1 em { color: var(--brass); font-style: italic; font-weight: 600; }
   content: ""; position: absolute; inset: 8px;
   border: 1px solid var(--paper-2); border-radius: 6px; pointer-events: none;
 }
-.menu-col h3 { font: 800 1.7rem var(--serif); color: var(--ink); }
-.menu-tag { font-style: italic; color: var(--muted); margin: 0 0 1.6em; font-family: var(--serif); }
+.menu-col h3 { font: 800 1.7rem var(--serif); color: var(--ink); margin-bottom: .8em; }
+
 .menu ul { list-style: none; margin: 0; padding: 0; }
 .menu li { display: flex; align-items: baseline; gap: 10px; padding: 11px 0; }
 .menu li + li { border-top: 1px solid var(--paper-2); }
@@ -211,7 +211,7 @@ h1 em { color: var(--brass); font-style: italic; font-weight: 600; }
 .cta {
   background:
     linear-gradient(rgba(20,17,16,.82), rgba(20,17,16,.82)),
-    url("https://img1.wsimg.com/isteam/ip/9cce2a00-6965-47c5-9766-1b004aaeb468/IMG-0881.jpg/:/rs=w:1600") center 40% / cover;
+    url("images/shop.jpg") center 40% / cover;
   color: #fff; text-align: center; padding: 120px 0;
   border-top: 4px solid var(--brass);
 }
