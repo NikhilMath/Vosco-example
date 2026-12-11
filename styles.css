@@ -145,8 +145,6 @@ h1 em { color: var(--brass); font-style: italic; font-weight: 600; }
 .menu li span { font-weight: 500; }
 .menu li i { flex: 1; border-bottom: 2px dotted var(--line); transform: translateY(-4px); }
 .menu li b { font: 600 1.15rem var(--serif); color: var(--red); white-space: nowrap; }
-.menu li small { flex-basis: 100%; color: var(--muted); font-size: .85rem; line-height: 1.4; }
-.menu li p { flex-basis: 100%; margin: 10px 0 4px; padding-left: 14px; border-left: 2px solid var(--brass); color: var(--muted); font-size: .88rem; font-style: italic; line-height: 1.55; }
 .menu-cta { margin-top: 48px; display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap; color: var(--muted); }
 .menu-cta a:not(.btn) { color: var(--text); font-weight: 600; }
 
