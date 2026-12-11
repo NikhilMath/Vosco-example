@@ -3,133 +3,283 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vosco</title>
-  <meta name="description" content="Vosco: an example site hosted on GitHub Pages.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23e4572e'/><path d='M8 9l8 15 8-15' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <title>Vosco's Barbershop | Haircuts, Shaves &amp; Grooming in Logan, Utah</title>
+  <meta name="description" content="Vosco's Barbershop in Logan, Utah. Old school style with fresh new flair. Haircuts, straight razor shaves, beard trims and grooming. Book online.">
+  <meta property="og:title" content="Vosco's Barbershop">
+  <meta property="og:description" content="Old school style with fresh new flair. Haircuts, shaves and grooming in Logan, Utah.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://img1.wsimg.com/isteam/ip/9cce2a00-6965-47c5-9766-1b004aaeb468/IMG-0881.jpg/:/rs=w:1200">
+  <meta name="theme-color" content="#141110">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23141110'/><text x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='20' font-weight='700' fill='%23c9a46a'>V</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;500;600&family=Oswald:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarberShop",
+    "name": "Vosco's Barbershop",
+    "image": "https://img1.wsimg.com/isteam/ip/9cce2a00-6965-47c5-9766-1b004aaeb468/IMG-0881.jpg/:/rs=w:1200",
+    "telephone": "+1-435-535-3941",
+    "email": "voscosbarbershop@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1451 North 200 East, Suite 180",
+      "addressLocality": "Logan",
+      "addressRegion": "UT",
+      "postalCode": "84341",
+      "addressCountry": "US"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 41.758481, "longitude": -111.830568 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00" }
+    ],
+    "priceRange": "$5 - $40",
+    "sameAs": [
+      "https://www.instagram.com/voscosbarbershop",
+      "https://www.facebook.com/110341647771191",
+      "https://www.yelp.com/biz/ykmNR6i78KvlJPrePxNFcg"
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip" href="#services">Skip to services</a>
+
   <header class="nav">
     <div class="wrap nav-inner">
-      <a class="logo" href="#top" aria-label="Vosco home">
-        <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M8 9l8 15 8-15"/></svg>
-        Vosco
-      </a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <a class="logo" href="#top">Vosco's <span>Barbershop</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
       <nav id="nav-links" class="nav-links">
-        <a href="#features">Features</a>
-        <a href="#how">How it works</a>
-        <a href="#faq">FAQ</a>
-        <a class="btn btn-small" href="#contact">Get in touch</a>
+        <a href="#services">Services</a>
+        <a href="#team">Barbers</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit</a>
+        <a class="btn btn-small" href="https://www.fresha.com/providers/vsr8epk8?pId=443087" target="_blank" rel="noopener">Book now</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
+    <!-- Hero -->
     <section class="hero">
+      <div class="hero-bg" role="img" aria-label="Inside Vosco's Barbershop: vintage barber chairs, brick walls and an arched window"></div>
       <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">Hosted free on GitHub Pages</p>
-          <h1>Ideas, shipped <em>simply</em>.</h1>
-          <p class="lede">Vosco is an example site: plain HTML and CSS, no build step, published straight from this repository. Edit a file, push, and it's live.</p>
-          <div class="hero-actions">
-            <a class="btn" href="#features">See what's inside</a>
-            <a class="btn btn-ghost" href="https://github.com/NikhilMath/Vosco-example">View the source</a>
-          </div>
+        <h1>Old school style<br>with <em>fresh new flair</em>.</h1>
+        <p class="lede">Classic cuts, hot straight razor shaves and grooming done right by barbers who won't let you out of the chair until it's just how you like it.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://www.fresha.com/providers/vsr8epk8?pId=443087" target="_blank" rel="noopener">Book an appointment</a>
+          <a class="btn btn-ghost" href="#services">See prices</a>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="card card-a">
-            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-            <div class="line w80"></div><div class="line w60"></div><div class="line w70"></div>
+        <div class="hero-meta">
+          <div>
+            <span class="status" id="open-status" aria-live="polite">Mon–Fri 9–7 · Sat 9–5</span>
           </div>
-          <div class="card card-b">
-            <div class="stat">100<span>%</span></div>
-            <div class="stat-label">static</div>
-          </div>
-          <div class="card card-c">
-            <div class="bar" style="--h:40%"></div><div class="bar" style="--h:70%"></div>
-            <div class="bar" style="--h:55%"></div><div class="bar" style="--h:90%"></div>
-          </div>
+          <a href="tel:4355353941">435-535-3941</a>
         </div>
       </div>
     </section>
 
-    <section id="features" class="section">
+    <!-- Services -->
+    <section id="services" class="section">
       <div class="wrap">
-        <h2>What you get</h2>
-        <p class="section-lede">Everything a small site needs, nothing it doesn't.</p>
-        <div class="grid">
-          <article class="feature reveal">
-            <div class="icon">⚡</div>
-            <h3>Fast by default</h3>
-            <p>Static files served from GitHub's CDN. No server, no database, no waiting.</p>
+        <header class="section-head">
+          <h2>Services &amp; prices</h2>
+        </header>
+
+        <div class="menu">
+          <div class="menu-col reveal">
+            <h3>Haircuts</h3>
+            <p class="menu-tag">Old school style with fresh new flair</p>
+            <ul>
+              <li><span>Haircut</span><i></i><b>$35</b></li>
+              <li><span>Haircut &amp; wash</span><i></i><b>$40</b></li>
+              <li><span>Design</span><i></i><b>$5–10</b></li>
+            </ul>
+          </div>
+          <div class="menu-col reveal">
+            <h3>Shaves</h3>
+            <p class="menu-tag">So fresh and so clean</p>
+            <ul>
+              <li><span>Straight razor face shave</span><i></i><b>$20</b></li>
+              <li><span>Beard trim</span><i></i><b>$20</b></li>
+            </ul>
+          </div>
+          <div class="menu-col reveal">
+            <h3>Grooming</h3>
+            <p class="menu-tag">When you need to look your best</p>
+            <ul>
+              <li><span>Facial</span><i></i><b>$25</b></li>
+              <li><span>Eyebrow waxing</span><i></i><b>$15</b></li>
+              <li><span>Scalp treatment</span><i></i><b>$10</b></li>
+              <li><span>Nose wax</span><i></i><b>$5</b></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="menu-cta">
+          <a class="btn" href="https://www.fresha.com/providers/vsr8epk8?pId=443087" target="_blank" rel="noopener">Book online</a>
+          <span>or call <a href="tel:4355353941">435-535-3941</a></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" class="section section-dark">
+      <div class="wrap">
+        <header class="section-head">
+          <h2>Meet the barbers</h2>
+        </header>
+
+        <div class="team">
+          <article class="barber reveal">
+            <img src="https://img1.wsimg.com/isteam/ip/9cce2a00-6965-47c5-9766-1b004aaeb468/IMG_4671.jpg/:/cr=t:17.89%25,l:0%25,w:100%25,h:56.39%25/rs=w:800,h:600,cg:true" alt="Anson Vosco Call" loading="lazy" width="800" height="600">
+            <div class="barber-body">
+              <h3>Anson “Vosco” Call</h3>
+              <p class="from">Burley, Idaho</p>
+              <p>Wanted to be a barber for as long as he can remember, and now he's living the dream. Patient to a fault: he won't let you out of the chair until the cut is exactly how you like it. Fly fishes in summer, skis in winter.</p>
+            </div>
           </article>
-          <article class="feature reveal">
-            <div class="icon">📱</div>
-            <h3>Works everywhere</h3>
-            <p>A responsive layout that reads well on a phone, a tablet or a wide monitor.</p>
+          <article class="barber reveal">
+            <img src="https://img1.wsimg.com/isteam/ip/9cce2a00-6965-47c5-9766-1b004aaeb468/IMG_4938.jpg/:/cr=t:21.8%25,l:0%25,w:100%25,h:56.39%25/rs=w:800,h:600,cg:true" alt="Benji Bonilla" loading="lazy" width="800" height="600">
+            <div class="barber-body">
+              <h3>Benji Bonilla</h3>
+              <p class="from">Logan native</p>
+              <p>Loves anything to do with sports and the outdoors. Takes pride in making every client feel comfortable and welcome the moment they sit down.</p>
+            </div>
           </article>
-          <article class="feature reveal">
-            <div class="icon">✏️</div>
-            <h3>Easy to edit</h3>
-            <p>One HTML file and one stylesheet. Change the words, swap the colours, done.</p>
+          <article class="barber reveal">
+            <img src="https://img1.wsimg.com/isteam/ip/9cce2a00-6965-47c5-9766-1b004aaeb468/blob.png/:/cr=t:12.5%25,l:0%25,w:100%25,h:75%25/rs=w:800,h:600,cg:true" alt="Brooklyn Winn Call" loading="lazy" width="800" height="600">
+            <div class="barber-body">
+              <h3>Brooklyn Winn Call</h3>
+              <p class="from">Burley, Idaho · Logan for 5 years</p>
+              <p>Cutting hair is one of her passions. Loves learning new techniques and connecting with clients. Off the clock you'll find her backpacking, hiking or soaking up the sun with music on.</p>
+            </div>
           </article>
-          <article class="feature reveal">
-            <div class="icon">🆓</div>
-            <h3>Free hosting</h3>
-            <p>GitHub Pages hosts public repositories at no cost, with HTTPS included.</p>
+          <article class="barber reveal">
+            <img src="https://img1.wsimg.com/isteam/ip/9cce2a00-6965-47c5-9766-1b004aaeb468/blob-c2c74b2.png/:/cr=t:12.5%25,l:0%25,w:100%25,h:75%25/rs=w:800,h:600,cg:true" alt="Abigail Johnson" loading="lazy" width="800" height="600">
+            <div class="barber-body">
+              <h3>Abigail Johnson</h3>
+              <p class="from">Cache Valley born &amp; raised</p>
+              <p>Spent the last few years in Las Vegas learning scalp micropigmentation and is happy to be back home. Spends her free time in the mountains with her pup, Iris. Here to leave you refreshed and pampered.</p>
+            </div>
+          </article>
+          <article class="barber reveal">
+            <img src="https://img1.wsimg.com/isteam/ip/9cce2a00-6965-47c5-9766-1b004aaeb468/IMG_6907.JPEG/:/cr=t:30.22%25,l:0%25,w:100%25,h:34.74%25/rs=w:800,h:600,cg:true" alt="Kolmyn Foulger" loading="lazy" width="800" height="600">
+            <div class="barber-body">
+              <h3>Kolmyn Foulger</h3>
+              <p class="from">Outdoorsman</p>
+              <p>Happiest outdoors: skiing, fishing, hiking. Passionate about the craft and always sharpening it, bringing creativity and precision to every cut. Gets along great with kids, too.</p>
+            </div>
+          </article>
+          <article class="barber reveal">
+            <img src="https://img1.wsimg.com/isteam/ip/9cce2a00-6965-47c5-9766-1b004aaeb468/image_50411009.JPG/:/cr=t:17.44%25,l:0%25,w:100%25,h:65.12%25/rs=w:800,h:600,cg:true" alt="Keaton Richards" loading="lazy" width="800" height="600">
+            <div class="barber-body">
+              <h3>Keaton Richards</h3>
+              <p class="from">Mantua, Utah</p>
+              <p>Has wanted to be a barber since his first real barbershop experience at 15. Driven to serve and always honing his craft. Happiest on his dirt bike.</p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="how" class="section section-alt">
+    <!-- Gallery -->
+    <section id="gallery" class="section">
       <div class="wrap">
-        <h2>How it works</h2>
-        <ol class="steps">
-          <li class="reveal"><span class="num">1</span><div><h3>Edit</h3><p>Open <code>index.html</code> or <code>styles.css</code> and make your changes.</p></div></li>
-          <li class="reveal"><span class="num">2</span><div><h3>Push</h3><p>Commit and push to the <code>main</code> branch.</p></div></li>
-          <li class="reveal"><span class="num">3</span><div><h3>Live</h3><p>GitHub Pages republishes the site in about a minute.</p></div></li>
-        </ol>
+        <header class="section-head">
+          <h2>Fresh out of the chair</h2>
+        </header>
+        <div class="gallery" id="gallery-grid"></div>
+        <p class="gallery-more"><a href="https://www.instagram.com/voscosbarbershop" target="_blank" rel="noopener">More on Instagram @voscosbarbershop →</a></p>
       </div>
     </section>
 
-    <section id="faq" class="section">
-      <div class="wrap narrow">
-        <h2>Questions</h2>
-        <details class="reveal">
-          <summary>Can I use my own domain?</summary>
-          <p>Yes. Add a <code>CNAME</code> file with your domain and point your DNS at GitHub Pages, then set it under the repository's Settings → Pages.</p>
-        </details>
-        <details class="reveal">
-          <summary>Do I need a build tool?</summary>
-          <p>No. This site is plain HTML, CSS and a few lines of JavaScript. You can add a static site generator later if you want one.</p>
-        </details>
-        <details class="reveal">
-          <summary>How do I add another page?</summary>
-          <p>Create a new file such as <code>about.html</code> next to <code>index.html</code> and link to it. It will be served at <code>/about.html</code>.</p>
-        </details>
+    <!-- Visit -->
+    <section id="visit" class="section section-dark">
+      <div class="wrap visit">
+        <div class="visit-info">
+          <header class="section-head left">
+            <h2>Visit the shop</h2>
+          </header>
+
+          <div class="info-block">
+            <h3>Address</h3>
+            <p>1451 North 200 East, Suite 180<br>Logan, Utah 84341</p>
+            <a class="link" href="https://www.google.com/maps/dir/?api=1&destination=1451+N+200+E+Suite+180+Logan+UT+84341" target="_blank" rel="noopener">Get directions →</a>
+          </div>
+
+          <div class="info-block">
+            <h3>Hours</h3>
+            <table class="hours" id="hours">
+              <tr data-days="1,2,3,4,5"><th>Monday – Friday</th><td>9:00 am – 7:00 pm</td></tr>
+              <tr data-days="6"><th>Saturday</th><td>9:00 am – 5:00 pm</td></tr>
+              <tr data-days="0"><th>Sunday</th><td>Closed</td></tr>
+            </table>
+          </div>
+
+          <div class="info-block">
+            <h3>Contact</h3>
+            <ul class="contact">
+              <li><span>Shop</span><a href="tel:4355353941">435-535-3941</a></li>
+              <li><span>Call or text</span><a href="sms:2083120993">208-312-0993</a></li>
+              <li><span>Email</span><a href="mailto:voscosbarbershop@gmail.com">voscosbarbershop@gmail.com</a></li>
+            </ul>
+          </div>
+
+          <div class="social">
+            <a href="https://www.instagram.com/voscosbarbershop" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="fill"/></svg>
+            </a>
+            <a href="https://www.facebook.com/110341647771191" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg>
+            </a>
+            <a href="https://www.yelp.com/biz/ykmNR6i78KvlJPrePxNFcg" target="_blank" rel="noopener" aria-label="Yelp reviews">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="map">
+          <iframe title="Map to Vosco's Barbershop" src="https://www.google.com/maps?q=Vosco's+Barbershop,+1451+N+200+E+Suite+180,+Logan,+UT+84341&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="cta">
+    <!-- CTA -->
+    <section class="cta">
       <div class="wrap cta-inner">
-        <h2>Make it yours.</h2>
-        <p>Fork the repository, change the copy, and you have a site of your own.</p>
-        <a class="btn btn-light" href="https://github.com/NikhilMath/Vosco-example">Open on GitHub</a>
+        <h2>Ready for a fresh cut?</h2>
+        <p>Pick your barber and a time that works. Takes less than a minute.</p>
+        <a class="btn" href="https://www.fresha.com/providers/vsr8epk8?pId=443087" target="_blank" rel="noopener">Book now</a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <span>© <span id="year">2026</span> Vosco</span>
+      <span>© <span id="year">2026</span> Vosco's Barbershop · Logan, Utah</span>
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>
+
+  <!-- Sticky mobile booking bar -->
+  <div class="mobile-bar">
+    <a href="tel:4355353941" class="mb-call">Call</a>
+    <a href="https://www.fresha.com/providers/vsr8epk8?pId=443087" target="_blank" rel="noopener" class="mb-book">Book now</a>
+  </div>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <button class="lb-close" aria-label="Close">×</button>
+    <button class="lb-prev" aria-label="Previous photo">‹</button>
+    <img alt="">
+    <button class="lb-next" aria-label="Next photo">›</button>
+  </dialog>
 
   <script src="script.js"></script>
 </body>
