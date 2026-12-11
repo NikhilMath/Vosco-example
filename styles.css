@@ -214,9 +214,9 @@ h1 em { color: var(--brass); font-style: italic; font-weight: 600; }
 .link { color: var(--brass); text-decoration: none; font-weight: 600; }
 .link:hover { color: var(--brass-2); }
 .hours { border-collapse: collapse; width: 100%; max-width: 420px; }
-.hours th, .hours td { padding: 6px 0; text-align: left; font-weight: 400; color: #fff; }
+.hours th, .hours td { padding: 6px 0; text-align: left; font-weight: 400; }
 .hours td { text-align: right; color: #fff; }
-.hours tr.today th, .hours tr.today td { font-weight: 600; }
+.hours tr.today th, .hours tr.today td { color: var(--brass); font-weight: 600; }
 .contact { list-style: none; margin: 0; padding: 0; }
 .contact li { display: flex; justify-content: space-between; gap: 16px; padding: 5px 0; max-width: 420px; }
 .contact a { color: #fff; text-decoration: none; }
