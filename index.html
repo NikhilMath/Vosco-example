@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;500;600&family=Oswald:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -137,40 +137,40 @@
             <img src="images/team/anson.jpg" alt="Anson Vosco Call" loading="lazy" width="800" height="600">
             <div class="barber-body">
               <h3>Anson “Vosco” Call</h3>
-              <p class="from">Burley, Idaho</p>
-              <p>Wanted to be a barber for as long as he can remember, and now he's living the dream. Patient to a fault: he won't let you out of the chair until the cut is exactly how you like it. Fly fishes in summer, skis in winter.</p>
+              <p class="bio" hidden>Wanted to be a barber for as long as he can remember, and now he's living the dream. Patient to a fault: he won't let you out of the chair until the cut is exactly how you like it. Fly fishes in summer, skis in winter.</p>
+              <button type="button" class="learn-more">Learn more</button>
             </div>
           </article>
           <article class="barber reveal">
             <img src="images/team/benji.jpg" alt="Benji Bonilla" loading="lazy" width="800" height="600">
             <div class="barber-body">
               <h3>Benji Bonilla</h3>
-              <p class="from">Logan native</p>
-              <p>Loves anything to do with sports and the outdoors. Takes pride in making every client feel comfortable and welcome the moment they sit down.</p>
+              <p class="bio" hidden>Loves anything to do with sports and the outdoors. Takes pride in making every client feel comfortable and welcome the moment they sit down.</p>
+              <button type="button" class="learn-more">Learn more</button>
             </div>
           </article>
           <article class="barber reveal">
             <img src="images/team/brooklyn.png" alt="Brooklyn Winn Call" loading="lazy" width="800" height="600">
             <div class="barber-body">
               <h3>Brooklyn Winn Call</h3>
-              <p class="from">Burley, Idaho · Logan for 5 years</p>
-              <p>Cutting hair is one of her passions. Loves learning new techniques and connecting with clients. Off the clock you'll find her backpacking, hiking or soaking up the sun with music on.</p>
+              <p class="bio" hidden>Cutting hair is one of her passions. Loves learning new techniques and connecting with clients. Off the clock you'll find her backpacking, hiking or soaking up the sun with music on.</p>
+              <button type="button" class="learn-more">Learn more</button>
             </div>
           </article>
           <article class="barber reveal">
             <img src="images/team/kolmyn.jpg" alt="Kolmyn Foulger" loading="lazy" width="800" height="600">
             <div class="barber-body">
               <h3>Kolmyn Foulger</h3>
-              <p class="from">Outdoorsman</p>
-              <p>Happiest outdoors: skiing, fishing, hiking. Passionate about the craft and always sharpening it, bringing creativity and precision to every cut. Gets along great with kids, too.</p>
+              <p class="bio" hidden>Happiest outdoors: skiing, fishing, hiking. Passionate about the craft and always sharpening it, bringing creativity and precision to every cut. Gets along great with kids, too.</p>
+              <button type="button" class="learn-more">Learn more</button>
             </div>
           </article>
           <article class="barber reveal">
             <img src="images/team/keaton.jpg" alt="Keaton Richards" loading="lazy" width="800" height="600">
             <div class="barber-body">
               <h3>Keaton Richards</h3>
-              <p class="from">Mantua, Utah</p>
-              <p>Has wanted to be a barber since his first real barbershop experience at 15. Driven to serve and always honing his craft. Happiest on his dirt bike.</p>
+              <p class="bio" hidden>Has wanted to be a barber since his first real barbershop experience at 15. Driven to serve and always honing his craft. Happiest on his dirt bike.</p>
+              <button type="button" class="learn-more">Learn more</button>
             </div>
           </article>
           <article class="barber reveal">
@@ -178,7 +178,7 @@
             <div class="photo-placeholder" role="img" aria-label="Photo of Maya coming soon"></div>
             <div class="barber-body">
               <h3>Maya</h3>
-              <!-- TODO: add hometown in <p class="from"> and a short bio in <p> -->
+              <!-- TODO: add <p class="bio" hidden>Maya's bio</p> and <button type="button" class="learn-more">Learn more</button> -->
             </div>
           </article>
         </div>
@@ -270,6 +270,17 @@
     <a href="https://www.fresha.com/providers/vsr8epk8?pId=443087" target="_blank" rel="noopener" class="mb-book">Book now</a>
   </div>
 
+  <!-- Barber bio -->
+  <dialog class="bio-modal" id="bio-modal" aria-labelledby="bio-name">
+    <button class="bio-close" aria-label="Close">×</button>
+    <img alt="">
+    <div class="bio-body">
+      <h3 id="bio-name"></h3>
+      <p></p>
+      <a class="btn" href="https://www.fresha.com/providers/vsr8epk8?pId=443087" target="_blank" rel="noopener">Book with <span></span></a>
+    </div>
+  </dialog>
+
   <!-- Lightbox -->
   <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
     <button class="lb-close" aria-label="Close">×</button>
@@ -278,6 +289,6 @@
     <button class="lb-next" aria-label="Next photo">›</button>
   </dialog>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>

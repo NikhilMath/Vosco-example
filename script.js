@@ -55,6 +55,26 @@ links.addEventListener("click", (e) => { if (e.target.closest("a")) setMenu(fals
   });
 })();
 
+// Barber bio pop-up
+const bioModal = document.getElementById("bio-modal");
+const openBio = (card) => {
+  const name = card.querySelector("h3").textContent;
+  const img = card.querySelector("img");
+  bioModal.querySelector("img").src = img.getAttribute("src");
+  bioModal.querySelector("img").alt = img.alt;
+  bioModal.querySelector("h3").textContent = name;
+  bioModal.querySelector("p").textContent = card.querySelector(".bio").textContent;
+  bioModal.querySelector(".btn span").textContent = name.split(" ")[0];
+  bioModal.showModal();
+};
+document.querySelectorAll(".barber").forEach((card) => {
+  if (!card.querySelector(".bio")) return;
+  card.querySelector(".learn-more").addEventListener("click", () => openBio(card));
+  card.querySelector("img").addEventListener("click", () => openBio(card));
+});
+bioModal.querySelector(".bio-close").addEventListener("click", () => bioModal.close());
+bioModal.addEventListener("click", (e) => { if (e.target === bioModal) bioModal.close(); });
+
 // Gallery
 const PHOTO_COUNT = 21;
 const photos = Array.from({ length: PHOTO_COUNT }, (_, i) => String(i + 1).padStart(2, "0") + ".jpg");

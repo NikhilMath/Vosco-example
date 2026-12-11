@@ -162,10 +162,38 @@ h1 em { color: var(--brass); font-style: italic; font-weight: 600; }
 .barber img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 30%; filter: saturate(.9) contrast(1.03); transition: filter .3s ease; background: var(--ink-3); }
 .barber:hover img { filter: none; }
 .photo-placeholder { width: 100%; aspect-ratio: 1 / 1; background: var(--ink-3); }
+.barber h3 { margin-bottom: .5em; }
+.learn-more {
+  background: none; border: 0; padding: 0; cursor: pointer;
+  color: var(--brass); font: 500 .8rem var(--cond); letter-spacing: .18em; text-transform: uppercase;
+}
+.learn-more::after { content: " →"; transition: margin .2s ease; }
+.learn-more:hover { color: var(--brass-2); }
+.learn-more:hover::after { margin-left: 4px; }
+.barber img { cursor: pointer; }
+
+/* Barber bio pop-up */
+.bio-modal {
+  width: min(760px, 100vw - 32px); max-height: calc(100vh - 32px);
+  padding: 0; border: 1px solid var(--line-dark); border-radius: var(--radius);
+  background: var(--ink-2); color: rgba(255,255,255,.85); overflow: auto;
+}
+.bio-modal::backdrop { background: rgba(10, 8, 7, .8); backdrop-filter: blur(3px); }
+.bio-modal[open] { display: grid; grid-template-columns: 1fr 1.2fr; animation: pop .2s ease-out; }
+@keyframes pop { from { opacity: 0; transform: translateY(12px); } }
+.bio-modal img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; object-position: center 30%; }
+.bio-body { padding: 40px 36px 36px; display: flex; flex-direction: column; justify-content: center; }
+.bio-body h3 { font: 800 2rem var(--serif); color: #fff; margin-bottom: .6em; }
+.bio-body p { margin: 0 0 1.8em; line-height: 1.7; }
+.bio-body .btn { align-self: flex-start; }
+.bio-close {
+  position: absolute; top: 12px; right: 12px; z-index: 1;
+  width: 40px; height: 40px; border-radius: 50%; border: 0; cursor: pointer;
+  background: rgba(20,17,16,.7); color: #fff; font-size: 1.6rem; line-height: 1;
+}
+.bio-close:hover { background: rgba(20,17,16,.95); }
 .barber-body { padding: 24px 26px 28px; }
 .barber h3 { font: 800 1.35rem var(--serif); margin-bottom: .15em; }
-.from { font: 500 .75rem var(--cond); letter-spacing: .2em; text-transform: uppercase; color: var(--brass); margin: 0 0 1em; }
-.barber p:last-child { margin: 0; font-size: .96rem; color: var(--muted-dark); }
 
 /* Gallery */
 .gallery { columns: 4 220px; column-gap: 14px; }
@@ -294,11 +322,14 @@ h1 em { color: var(--brass); font-style: italic; font-weight: 600; }
   .section-head { margin-bottom: 44px; }
   .menu { grid-template-columns: 1fr; }
   .team { gap: 12px; }
+  .bio-modal[open] { grid-template-columns: 1fr; }
+  .bio-modal img { height: 260px; min-height: 0; }
+  .bio-body { padding: 24px 22px 26px; }
+  .bio-body h3 { font-size: 1.6rem; }
+  .bio-body .btn { align-self: stretch; text-align: center; }
   .team .barber { flex-basis: calc((100% - 12px) / 2); }
   .barber-body { padding: 14px 14px 18px; }
   .barber h3 { font-size: 1.05rem; }
-  .from { font-size: .62rem; letter-spacing: .14em; margin-bottom: .7em; }
-  .barber p:last-child { font-size: .84rem; line-height: 1.5; }
   .menu-col { padding: 30px 24px 22px; }
   .gallery { columns: 2; column-gap: 10px; }
   .gallery button { margin-bottom: 10px; }
