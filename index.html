@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vosco</title>
+  <meta name="description" content="Vosco: an example site hosted on GitHub Pages.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23e4572e'/><path d='M8 9l8 15 8-15' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="logo" href="#top" aria-label="Vosco home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M8 9l8 15 8-15"/></svg>
+        Vosco
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav id="nav-links" class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-small" href="#contact">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Hosted free on GitHub Pages</p>
+          <h1>Ideas, shipped <em>simply</em>.</h1>
+          <p class="lede">Vosco is an example site: plain HTML and CSS, no build step, published straight from this repository. Edit a file, push, and it's live.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#features">See what's inside</a>
+            <a class="btn btn-ghost" href="https://github.com/NikhilMath/Vosco-example">View the source</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="card card-a">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <div class="line w80"></div><div class="line w60"></div><div class="line w70"></div>
+          </div>
+          <div class="card card-b">
+            <div class="stat">100<span>%</span></div>
+            <div class="stat-label">static</div>
+          </div>
+          <div class="card card-c">
+            <div class="bar" style="--h:40%"></div><div class="bar" style="--h:70%"></div>
+            <div class="bar" style="--h:55%"></div><div class="bar" style="--h:90%"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="wrap">
+        <h2>What you get</h2>
+        <p class="section-lede">Everything a small site needs, nothing it doesn't.</p>
+        <div class="grid">
+          <article class="feature reveal">
+            <div class="icon">⚡</div>
+            <h3>Fast by default</h3>
+            <p>Static files served from GitHub's CDN. No server, no database, no waiting.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon">📱</div>
+            <h3>Works everywhere</h3>
+            <p>A responsive layout that reads well on a phone, a tablet or a wide monitor.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon">✏️</div>
+            <h3>Easy to edit</h3>
+            <p>One HTML file and one stylesheet. Change the words, swap the colours, done.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon">🆓</div>
+            <h3>Free hosting</h3>
+            <p>GitHub Pages hosts public repositories at no cost, with HTTPS included.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section section-alt">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li class="reveal"><span class="num">1</span><div><h3>Edit</h3><p>Open <code>index.html</code> or <code>styles.css</code> and make your changes.</p></div></li>
+          <li class="reveal"><span class="num">2</span><div><h3>Push</h3><p>Commit and push to the <code>main</code> branch.</p></div></li>
+          <li class="reveal"><span class="num">3</span><div><h3>Live</h3><p>GitHub Pages republishes the site in about a minute.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="wrap narrow">
+        <h2>Questions</h2>
+        <details class="reveal">
+          <summary>Can I use my own domain?</summary>
+          <p>Yes. Add a <code>CNAME</code> file with your domain and point your DNS at GitHub Pages, then set it under the repository's Settings → Pages.</p>
+        </details>
+        <details class="reveal">
+          <summary>Do I need a build tool?</summary>
+          <p>No. This site is plain HTML, CSS and a few lines of JavaScript. You can add a static site generator later if you want one.</p>
+        </details>
+        <details class="reveal">
+          <summary>How do I add another page?</summary>
+          <p>Create a new file such as <code>about.html</code> next to <code>index.html</code> and link to it. It will be served at <code>/about.html</code>.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="cta">
+      <div class="wrap cta-inner">
+        <h2>Make it yours.</h2>
+        <p>Fork the repository, change the copy, and you have a site of your own.</p>
+        <a class="btn btn-light" href="https://github.com/NikhilMath/Vosco-example">Open on GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Vosco</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
