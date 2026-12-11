@@ -293,7 +293,12 @@ h1 em { color: var(--brass); font-style: italic; font-weight: 600; }
   .section { padding: 80px 0; }
   .section-head { margin-bottom: 44px; }
   .menu { grid-template-columns: 1fr; }
-  .team .barber { flex-basis: 100%; }
+  .team { gap: 12px; }
+  .team .barber { flex-basis: calc((100% - 12px) / 2); }
+  .barber-body { padding: 14px 14px 18px; }
+  .barber h3 { font-size: 1.05rem; }
+  .from { font-size: .62rem; letter-spacing: .14em; margin-bottom: .7em; }
+  .barber p:last-child { font-size: .84rem; line-height: 1.5; }
   .menu-col { padding: 30px 24px 22px; }
   .gallery { columns: 2; column-gap: 10px; }
   .gallery button { margin-bottom: 10px; }
