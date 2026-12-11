@@ -162,6 +162,7 @@ h1 em { color: var(--brass); font-style: italic; font-weight: 600; }
 .barber:hover { transform: translateY(-4px); border-color: var(--brass); }
 .barber img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 30%; filter: saturate(.9) contrast(1.03); transition: filter .3s ease; background: var(--ink-3); }
 .barber:hover img { filter: none; }
+.photo-placeholder { width: 100%; aspect-ratio: 1 / 1; background: var(--ink-3); }
 .barber-body { padding: 24px 26px 28px; }
 .barber h3 { font: 800 1.35rem var(--serif); margin-bottom: .15em; }
 .from { font: 500 .75rem var(--cond); letter-spacing: .2em; text-transform: uppercase; color: var(--brass); margin: 0 0 1em; }
