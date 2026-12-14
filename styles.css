@@ -169,7 +169,7 @@ h1 em { color: var(--brass); font-style: italic; font-weight: 600; }
 .learn-more::after { content: " →"; transition: margin .2s ease; }
 .learn-more:hover { color: var(--brass-2); }
 .learn-more:hover::after { margin-left: 4px; }
-.barber img { cursor: pointer; }
+.barber:has(.bio) img { cursor: pointer; }
 
 /* Barber bio pop-up */
 .bio-modal {
